@@ -5,50 +5,50 @@
   ],
   "test_period": [
     "2025-07-01",
-    "2026-11-28"
+    "2026-11-29"
   ],
-  "test_hours": 12385,
+  "test_hours": 12409,
   "models": {
     "Gradient boosting (this project)": {
-      "MAPE_%": 2.75,
-      "MAE_MW": 1459.0
+      "MAPE_%": 2.76,
+      "MAE_MW": 1461.0
     },
     "Naive: same hour last week": {
-      "MAPE_%": 4.85,
-      "MAE_MW": 2571.0
+      "MAPE_%": 4.86,
+      "MAE_MW": 2575.0
     },
     "Naive: same hour yesterday": {
       "MAPE_%": 7.4,
-      "MAE_MW": 3859.0
+      "MAE_MW": 3856.0
     }
   },
-  "improvement_vs_best_naive_%": 43.3,
-  "interval_80_coverage_%": 79.7,
+  "improvement_vs_best_naive_%": 43.2,
+  "interval_80_coverage_%": 79.6,
   "mape_by_hour": [
-    2.55,
+    2.56,
     2.63,
-    2.68,
-    2.62,
-    2.51,
-    2.54,
-    2.6,
-    2.41,
+    2.69,
+    2.63,
+    2.52,
+    2.55,
+    2.61,
+    2.42,
     2.48,
-    2.46,
-    2.77,
+    2.45,
+    2.76,
     3.07,
     3.19,
     3.33,
-    3.41,
-    3.33,
-    3.13,
-    2.89,
+    3.42,
+    3.34,
+    3.14,
+    2.9,
     2.58,
     2.48,
-    2.43,
-    2.6,
-    2.64,
-    2.76
+    2.44,
+    2.61,
+    2.65,
+    2.77
   ],
   "mape_by_weekday": [
     2.92,
@@ -57,7 +57,7 @@
     2.86,
     2.68,
     3.33,
-    2.82
+    2.84
   ],
-  "live_forecast_for": "2026-11-29"
+  "live_forecast_for": "2026-11-30"
 }
