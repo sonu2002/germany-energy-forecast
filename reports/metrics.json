@@ -5,9 +5,9 @@
   ],
   "test_period": [
     "2025-07-01",
-    "2026-12-04"
+    "2026-12-05"
   ],
-  "test_hours": 12529,
+  "test_hours": 12553,
   "models": {
     "Gradient boosting (this project)": {
       "MAPE_%": 2.75,
@@ -15,11 +15,11 @@
     },
     "Naive: same hour last week": {
       "MAPE_%": 4.83,
-      "MAE_MW": 2567.0
+      "MAE_MW": 2564.0
     },
     "Naive: same hour yesterday": {
-      "MAPE_%": 7.37,
-      "MAE_MW": 3850.0
+      "MAPE_%": 7.38,
+      "MAE_MW": 3854.0
     }
   },
   "improvement_vs_best_naive_%": 43.1,
@@ -31,11 +31,11 @@
     2.61,
     2.51,
     2.54,
-    2.61,
-    2.41,
+    2.6,
+    2.4,
     2.47,
-    2.46,
-    2.77,
+    2.45,
+    2.76,
     3.08,
     3.19,
     3.33,
@@ -55,9 +55,9 @@
     2.3,
     2.4,
     2.83,
-    2.66,
-    3.33,
+    2.65,
+    3.32,
     2.84
   ],
-  "live_forecast_for": "2026-12-05"
+  "live_forecast_for": "2026-12-06"
 }
